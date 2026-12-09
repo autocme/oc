@@ -10524,6 +10524,16 @@ msgid "ASCII characters are required for %(value)s in %(field)s"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_1
+msgid "Abha"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_2
+msgid "Abqaiq"
+msgstr ""
+
+#. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_model_search
 msgid "Abstract"
 msgstr ""
@@ -11013,6 +11023,16 @@ msgstr ""
 #: model:ir.model.fields,field_description:base.field_ir_sequence__number_next_actual
 #: model:ir.model.fields,field_description:base.field_ir_sequence_date_range__number_next_actual
 msgid "Actual Next Number"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_3
+msgid "Ad Dammam"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_4
+msgid "Ad Dawadami"
 msgstr ""
 
 #. module: base
@@ -11871,6 +11891,87 @@ msgstr ""
 #. module: base
 #: model:res.partner.industry,name:base.res_partner_industry_A
 msgid "Agriculture"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_21
+msgid "Al 'Uthmaniyah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_5
+msgid "Al Baha"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_6
+msgid "Al Bahah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_7
+msgid "Al Hada"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_8
+msgid "Al Hadithah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_9
+msgid "Al Hasa"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_10
+msgid "Al Jawf"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_11
+msgid "Al Jubayl Industrial City"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_12
+msgid "Al Kharj"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_13
+#: model:res.country.state,name:base.state_sa_14
+msgid "Al Khobar"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_15
+msgid "Al Khuraibah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_16
+msgid "Al Muajjiz"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_17
+msgid "Al Qahmah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_18
+msgid "Al Qunfudah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_19
+msgid "Al Qurainah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_20
+msgid "Al Shuqaiq"
 msgstr ""
 
 #. module: base
@@ -13373,6 +13474,16 @@ msgid "Apps:"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_22
+msgid "Ar Rass"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_23
+msgid "Arar"
+msgstr ""
+
+#. module: base
 #: model:ir.model.fields,field_description:base.field_ir_ui_view__arch_db
 msgid "Arch Blob"
 msgstr ""
@@ -13542,6 +13653,11 @@ msgstr ""
 #: model_terms:res.partner,website_description:base.res_partner_12
 #: model_terms:res.partner,website_description:base.res_partner_5
 msgid "As a team, we are happy to contribute to this event."
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_24
+msgid "Asfan"
 msgstr ""
 
 #. module: base
@@ -14802,6 +14918,11 @@ msgid "Bad file format: %s"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_25
+msgid "Badanah"
+msgstr ""
+
+#. module: base
 #: model:ir.model.fields,field_description:base.field_res_users__barcode
 msgid "Badge ID"
 msgstr ""
@@ -15416,6 +15537,11 @@ msgid "Birr"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_26
+msgid "Bisha"
+msgstr ""
+
+#. module: base
 #: model:ir.module.module,shortdesc:base.module_theme_bistro
 msgid "Bistro Theme"
 msgstr ""
@@ -15882,6 +16008,12 @@ msgstr ""
 #. module: base
 #: model:ir.model.fields,field_description:base.field_ir_asset__bundle
 msgid "Bundle name"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_27
+#: model:res.country.state,name:base.state_sa_28
+msgid "Buraydah"
 msgstr ""
 
 #. module: base
@@ -19239,6 +19371,16 @@ msgid "Devices"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_29
+msgid "Dhahran"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_30
+msgid "Dhuba"
+msgstr ""
+
+#. module: base
 #: model:ir.module.module,shortdesc:base.module_digest_enterprise
 msgid "Digest Enterprise"
 msgstr ""
@@ -21989,6 +22131,7 @@ msgstr ""
 
 #. module: base
 #: model:res.country,name:base.fj
+#: model:res.country.state,name:base.state_sa_31
 msgid "Fiji"
 msgstr ""
 
@@ -22758,6 +22901,11 @@ msgid "Gardening"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_32
+msgid "Gassim"
+msgstr ""
+
+#. module: base
 #: model:ir.module.module,shortdesc:base.module_sale_gelato
 msgid "Gelato"
 msgstr ""
@@ -23335,6 +23483,11 @@ msgid "Gulf Cooperation Council WMS Accounting"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_33
+msgid "Gurayat"
+msgstr ""
+
+#. module: base
 #: model:res.country,name:base.gy
 msgid "Guyana"
 msgstr ""
@@ -23415,6 +23568,16 @@ msgid "HVAC Services"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_34
+msgid "Hafar al Batin"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_35
+msgid "Hail"
+msgstr ""
+
+#. module: base
 #: model:ir.module.module,shortdesc:base.module_hair_salon
 msgid "Hair Salon"
 msgstr ""
@@ -23468,6 +23631,11 @@ msgid "Happy to be Sponsor"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_36
+msgid "Harad"
+msgstr ""
+
+#. module: base
 #: model:ir.module.module,shortdesc:base.module_iot_drivers
 msgid "Hardware Proxy"
 msgstr ""
@@ -23485,6 +23653,11 @@ msgstr ""
 #. module: base
 #: model:ir.model.fields,field_description:base.field_ir_module_module__has_iap
 msgid "Has Iap"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_37
+msgid "Hazm Al Jalamid"
 msgstr ""
 
 #. module: base
@@ -23687,6 +23860,11 @@ msgstr ""
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_attachment_form
 msgid "History"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_38
+msgid "Hofuf"
 msgstr ""
 
 #. module: base
@@ -25717,8 +25895,33 @@ msgid "Japan - Zengin Payment"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_39
+msgid "Jazan Economic City"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_40
+msgid "Jeddah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_41
+msgid "Jeddah Industrial City 2 & 3"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_42
+msgid "Jeddah Yachts Club Port"
+msgstr ""
+
+#. module: base
 #: model:res.country,name:base.je
 msgid "Jersey"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_43
+msgid "Jizan"
 msgstr ""
 
 #. module: base
@@ -25789,6 +25992,11 @@ msgid "Jordan E-Invoicing"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_44
+msgid "Jouf"
+msgstr ""
+
+#. module: base
 #: model:ir.model.fields,field_description:base.field_base_partner_merge_automatic_wizard__exclude_journal_item
 msgid "Journal Items associated to the contact"
 msgstr ""
@@ -25797,6 +26005,16 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_qweb_fields.py:0
 msgid "Json"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_45
+msgid "Juaymah Terminal"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_46
+msgid "Jubail"
 msgstr ""
 
 #. module: base
@@ -25923,6 +26141,11 @@ msgid "Key must be unique."
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_47
+msgid "Khamis Mushayt"
+msgstr ""
+
+#. module: base
 #: model:res.currency,currency_subunit_label:base.MRO
 #: model:res.currency,currency_subunit_label:base.MRU
 msgid "Khoums"
@@ -25941,6 +26164,21 @@ msgstr ""
 #. module: base
 #: model:res.currency,currency_unit_label:base.PGK
 msgid "Kina"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_48
+msgid "King Abdullah City"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_49
+msgid "King Fhad"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_50
+msgid "King Khalid"
 msgstr ""
 
 #. module: base
@@ -26824,6 +27062,11 @@ msgid "Litas"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_51
+msgid "Lith"
+msgstr ""
+
+#. module: base
 #: model:res.country,name:base.lt
 msgid "Lithuania"
 msgstr ""
@@ -27130,6 +27373,11 @@ msgid "Madagascar"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_52
+msgid "Madinah"
+msgstr ""
+
+#. module: base
 #. odoo-python
 #: code:addons/base/models/ir_mail_server.py:0
 msgid "Mail Delivery Failed"
@@ -27239,6 +27487,11 @@ msgid "Maintenance - MRP"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_53
+msgid "Majma"
+msgstr ""
+
+#. module: base
 #: model:ir.module.module,summary:base.module_voip
 msgid "Make and receive phone calls from within Odoo."
 msgstr ""
@@ -27246,6 +27499,11 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,summary:base.module_theme_nano
 msgid "Maker, Agencies, Creative, Design, IT, Services, Fancy"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_54
+msgid "Makkah"
 msgstr ""
 
 #. module: base
@@ -27647,6 +27905,11 @@ msgid "Management of leaves for part-time workers in France"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_55
+msgid "Manailih"
+msgstr ""
+
+#. module: base
 #: model:res.currency,currency_unit_label:base.AZN
 #: model:res.currency,currency_unit_label:base.TMT
 msgid "Manat"
@@ -27655,6 +27918,11 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_l10n_co_edi_mandate
 msgid "Mandate invoicing for Colombia"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_56
+msgid "Manfouha"
 msgstr ""
 
 #. module: base
@@ -28651,6 +28919,11 @@ msgid "Mrp Repairs"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_57
+msgid "Muhayil"
+msgstr ""
+
+#. module: base
 #: model:ir.model.fields.selection,name:base.selection__ir_actions_server__state__multi
 msgid "Multi Actions"
 msgstr ""
@@ -28734,6 +29007,11 @@ msgstr ""
 #. module: base
 #: model:res.currency,currency_unit_label:base.NGN
 msgid "Naira"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_58
+msgid "Najran"
 msgstr ""
 
 #. module: base
@@ -28844,6 +29122,11 @@ msgstr ""
 #. module: base
 #: model:ir.model.fields.selection,name:base.selection__res_partner__tz__navajo
 msgid "Navajo"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_59
+msgid "Nejran"
 msgstr ""
 
 #. module: base
@@ -33361,6 +33644,16 @@ msgid "QWeb Field Time"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_60
+msgid "Qaisumah"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_61
+msgid "Qalsn"
+msgstr ""
+
+#. module: base
 #: model:res.currency,currency_subunit_label:base.AZN
 msgid "Qapik"
 msgstr ""
@@ -33373,6 +33666,11 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_l10n_qa
 msgid "Qatar - Accounting"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_62
+msgid "Qatif"
 msgstr ""
 
 #. module: base
@@ -33462,6 +33760,11 @@ msgstr ""
 #: model:ir.module.module,summary:base.module_sale_expense
 #: model:ir.module.module,summary:base.module_sale_stock
 msgid "Quotation, Sales Orders, Delivery & Invoicing Control"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_63
+msgid "Qurayyah"
 msgstr ""
 
 #. module: base
@@ -33613,6 +33916,16 @@ msgid "RUT"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_64
+msgid "Rabigh"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_65
+msgid "Rafha"
+msgstr ""
+
+#. module: base
 #: model:ir.model.fields.selection,name:base.selection__res_company__font__raleway
 msgid "Raleway"
 msgstr ""
@@ -33620,6 +33933,26 @@ msgstr ""
 #. module: base
 #: model:res.currency,currency_unit_label:base.ZAR
 msgid "Rand"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_68
+msgid "Ras Al-Khair"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_69
+msgid "Ras Tanura"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_66
+msgid "Ras al Khafji"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_67
+msgid "Ras al Mishab"
 msgstr ""
 
 #. module: base
@@ -34263,6 +34596,16 @@ msgid "Ringgit"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_70
+msgid "Riyadh"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_71
+msgid "Riyadh Dry Port"
+msgstr ""
+
+#. module: base
 #: model:res.currency,currency_unit_label:base.SAR
 msgid "Riyal"
 msgstr ""
@@ -34641,6 +34984,11 @@ msgid "STANDARD TERMS AND CONDITIONS OF SALE"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_72
+msgid "Safaniya"
+msgstr ""
+
+#. module: base
 #: model:res.country,name:base.bl
 msgid "Saint Barthélémy"
 msgstr ""
@@ -34698,6 +35046,11 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,summary:base.module_l10n_be_hr_contract_salary
 msgid "Salary Package Configurator"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_73
+msgid "Salboukh"
 msgstr ""
 
 #. module: base
@@ -34960,6 +35313,11 @@ msgid "Salesperson"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_74
+msgid "Salwá"
+msgstr ""
+
+#. module: base
 #: model:res.country,name:base.ws
 msgid "Samoa"
 msgstr ""
@@ -35079,6 +35437,11 @@ msgstr ""
 #. module: base
 #: model:ir.model.fields,field_description:base.field_ir_actions_report__attachment
 msgid "Save as Attachment Prefix"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_75
+msgid "Sayhat"
 msgstr ""
 
 #. module: base
@@ -35821,6 +36184,11 @@ msgid "Seychelles"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_76
+msgid "Shadqam"
+msgstr ""
+
+#. module: base
 #: model:ir.model.fields,field_description:base.field_res_groups__share
 msgid "Share Group"
 msgstr ""
@@ -35839,6 +36207,11 @@ msgstr ""
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.ir_filters_view_form
 msgid "Shared with"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_77
+msgid "Sharurah"
 msgstr ""
 
 #. module: base
@@ -35939,6 +36312,11 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,summary:base.module_website_google_map
 msgid "Show your company address on Google Maps"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_78
+msgid "Shuaibah"
 msgstr ""
 
 #. module: base
@@ -37067,6 +37445,11 @@ msgid "Suffix value of the record for the sequence"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_79
+msgid "Sulayel"
+msgstr ""
+
+#. module: base
 #: model:ir.model.fields,field_description:base.field_ir_module_module__summary
 msgid "Summary"
 msgstr ""
@@ -37334,6 +37717,11 @@ msgid "Tabloid 29 279.4 x 431.8 mm"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_80
+msgid "Tabuk"
+msgstr ""
+
+#. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_res_partner_filter
 msgid "Tag"
 msgstr ""
@@ -37342,6 +37730,11 @@ msgstr ""
 #: model:ir.model.fields,field_description:base.field_res_partner__category_id
 #: model:ir.model.fields,field_description:base.field_res_users__category_id
 msgid "Tags"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_81
+msgid "Taif"
 msgstr ""
 
 #. module: base
@@ -39704,6 +40097,11 @@ msgid "Tunisia - Accounting Reports"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_82
+msgid "Turaif"
+msgstr ""
+
+#. module: base
 #: model:ir.model.fields.selection,name:base.selection__res_partner__tz__turkey
 msgid "Turkey"
 msgstr ""
@@ -39731,6 +40129,11 @@ msgstr ""
 msgid ""
 "Turn emails received in your mailbox into tasks and log their content as "
 "internal notes."
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_83
+msgid "Tusdeer Free Zone"
 msgstr ""
 
 #. module: base
@@ -40040,6 +40443,11 @@ msgid "UTM and posts on crm"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_84
+msgid "Udhailiyah"
+msgstr ""
+
+#. module: base
 #: model:res.country,name:base.ug
 msgid "Uganda"
 msgstr ""
@@ -40077,6 +40485,11 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_l10n_ua
 msgid "Ukraine - Accounting"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_85
+msgid "Umm Lajj"
 msgstr ""
 
 #. module: base
@@ -40131,6 +40544,11 @@ msgstr ""
 msgid ""
 "Unable to upgrade module \"%(module)s\" because an external dependency is "
 "not met: %(dependency)s"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_86
+msgid "Unayzah"
 msgstr ""
 
 #. module: base
@@ -41224,6 +41642,16 @@ msgid "WMS Landed Costs"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_87
+msgid "Wadi ad Dawasir"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_88
+msgid "Waisumah"
+msgstr ""
+
+#. module: base
 #: model:res.country,name:base.wf
 msgid "Wallis and Futuna"
 msgstr ""
@@ -41527,6 +41955,11 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,summary:base.module_theme_yes
 msgid "Wedding, Love, Photography, Services"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_89
+msgid "Wedjh"
 msgstr ""
 
 #. module: base
@@ -41890,6 +42323,16 @@ msgstr ""
 #. module: base
 #: model:res.currency,currency_subunit_label:base.VND
 msgid "Xu"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_91
+msgid "Yanbu Industrial City"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_90
+msgid "Yanbu commercial city"
 msgstr ""
 
 #. module: base
@@ -42348,6 +42791,11 @@ msgid "ZiGs"
 msgstr ""
 
 #. module: base
+#: model:res.country.state,name:base.state_sa_92
+msgid "Zilfi"
+msgstr ""
+
+#. module: base
 #: model:res.country,name:base.zw
 msgid "Zimbabwe"
 msgstr ""
@@ -42368,6 +42816,11 @@ msgstr ""
 #. module: base
 #: model:res.currency,currency_unit_label:base.PLN
 msgid "Zloty"
+msgstr ""
+
+#. module: base
+#: model:res.country.state,name:base.state_sa_93
+msgid "Zulayfayn"
 msgstr ""
 
 #. module: base
